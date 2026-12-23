@@ -18,7 +18,7 @@ SRC_URI = "git://github.com/soccentric-joshua/Joshua-Instrumentation.git;protoco
 # -- a release build must never silently float.
 # Held in its own variable: referencing SRCREV from inside SRCREV's own
 # expansion is self-referential and bitbake would recurse on it.
-INSTR_SRCREV ?= "480c2a14c29bb31065ec1f67cf5613446be43d8b"
+INSTR_SRCREV ?= "805a1090db2b4303b93a0382280095854f1208bd"
 SRCREV = "${@d.getVar('AUTOREV') if d.getVar('JOSHUA_DEV_BUILD') == '1' else d.getVar('INSTR_SRCREV')}"
 # One version for the whole suite (REQ §2). This used to read PV from
 # S/VERSION via a python expression: PV -> S -> WORKDIR -> PV (WORKDIR's own
